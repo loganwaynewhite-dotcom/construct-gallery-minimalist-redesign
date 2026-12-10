@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Shared header/hamburger/footer live in src/components/site-shell.tsx, wrapped around <Outlet /> in __root; why: one shell for all pages.
