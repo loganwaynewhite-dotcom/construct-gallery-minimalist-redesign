@@ -16,10 +16,10 @@ function Exhibitions() {
   return (
     <>
       <PageHeader eyebrow="Program" title="Exhibitions" />
-      <section className="grid gap-x-6 gap-y-14 px-5 py-16 md:grid-cols-3 md:px-10">
+      <section className="grid gap-x-6 gap-y-14 px-5 py-16 md:grid-cols-3 md:px-10 lg:px-16">
         {ITEMS.map((x) => (
           <article key={x.title}>
-            <img src={x.img} alt={x.title} loading="lazy" className="aspect-[4/5] w-full object-cover grayscale transition duration-700 hover:grayscale-0" />
+            <img src={x.img} alt={x.title} loading="lazy" className="aspect-[4/5] w-full object-cover grayscale transition-transform duration-700 hover:scale-[1.01]" />
             <p className="mt-5 text-xs uppercase tracking-[0.2em] text-muted-foreground">{x.status}</p>
             <h2 className="mt-2 text-3xl font-light">{x.title}</h2>
             <p className="mt-2 text-sm text-muted-foreground">{x.where}</p>

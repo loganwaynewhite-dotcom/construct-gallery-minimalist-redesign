@@ -16,7 +16,7 @@ function Visit() {
           { h: "Hours", lines: ["By appointment"] },
           { h: "Viewings", lines: ["Book a private viewing", "through the contact page"] },
         ].map((c) => (
-          <div key={c.h} className="bg-background p-5 md:p-10">
+          <div key={c.h} className="bg-background p-5 md:p-10 lg:p-16">
             <p className="text-xs uppercase tracking-[0.25em] text-muted-foreground">{c.h}</p>
             <div className="mt-4 text-2xl font-light">{c.lines.map((l) => <p key={l}>{l}</p>)}</div>
           </div>

@@ -10,7 +10,7 @@ function Contact() {
   return (
     <>
       <PageHeader eyebrow="Contact" title="Get in Touch" />
-      <section className="grid gap-10 px-5 py-16 md:grid-cols-2 md:px-10">
+      <section className="grid gap-10 px-5 py-16 md:grid-cols-2 md:px-10 lg:px-16">
         <div className="space-y-8">
           <div>
             <p className="text-xs uppercase tracking-[0.25em] text-muted-foreground">Gallery</p>
