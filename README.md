@@ -1,14 +1,16 @@
-# Welcome to your Lovable project
+# Construct Gallery Minimalist Redesign
+
+I am remaking a website that already exists. Its construct gallery.com. I want it to look like pacegallery.com using the same monochromatic black and white minimalist aesthetic that pace uses. I want the main page to be a scrollable wall of information. I want the same Hamburger menu and inside the normal informational pages: about, contact etc.
 
 This project was built with [Lovable](https://lovable.dev).
 
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/b0ca3a8c-124b-4332-b3db-70bc32c03b12).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +22,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
